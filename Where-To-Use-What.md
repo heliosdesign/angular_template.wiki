@@ -1,21 +1,32 @@
 This document is here to help standardize when to use what type of file or component and where to put it.
 
-##File Organization
+## File Organization
 
-###Modules
+### Modules
 
 A module is mostly an organizational technique. It is any feature that is spread across more than one file. Whenever it makes sense, modules should be their own eco-system and should touch other modules as little as possible.
 
 It is important to be flexible and scale up. If a feature is going to be pretty involved, ie have several directives or a bunch of assets, start it as a module. Otherwise just add it to core, and if it becomes larger then make it a module.
 
-##Angular Components
+## Angular Components
 
-###Views
+### Values & Constants
 
-###Controllers
+These are plain old Javascript objects that can be injected into other components.
 
-###Directives
+### Directives
 
-###Services [Service/Factory]
+Logic that involves interacting with the DOM.
 
-###Values & Constants
+### Services [Service/Factory]
+
+Logic that doesn’t involve interacting with the DOM, and/or will be shared among components.
+
+### Controllers
+
+The glue that holds all this stuff together.
+
+Controllers use a view-model, which we typically call `$scope.vm` or `$scope.viewData`, to control view-specific state (ie which menu is open, whether a component is visible).
+
+### Views
+

@@ -1,4 +1,11 @@
-Here is the file structure for an entire project.
+Files should be grouped by feature/module, not by type: `/src/modules/<module>/file.role.ext`, ie `cats.directive.js`.
+
+Template files should be named according to the `js` file that uses them, ie `cats.directive.html`.
+
+Lazily create folder structure: don’t make subfolders unless there are several things that should go inside them.
+
+
+Here’s an example file structure:
 
 ```
 /

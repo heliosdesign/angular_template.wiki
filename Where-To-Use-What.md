@@ -8,6 +8,8 @@ A module is mostly an organizational technique. It is any feature that is spread
 
 It is important to be flexible and scale up. If a feature is going to be pretty involved, ie have several directives or a bunch of assets, start it as a module. Otherwise just add it to core, and if it becomes larger then make it a module.
 
+See [File Structure](File Structure)
+
 ## Angular Components
 
 ### Values & Constants

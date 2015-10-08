@@ -14,8 +14,8 @@ Here is the file structure for an entire project.
 
     /modules       <- your code here
 
-      /core
-        /assets    <- global assets
+      /core        <- the base module
+        /assets
           svgdefs.svg
         /config
           routes.js

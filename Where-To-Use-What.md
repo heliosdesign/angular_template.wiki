@@ -28,7 +28,11 @@ Logic that doesn’t involve interacting with the DOM, and/or will be shared amo
 
 The glue that holds all this stuff together.
 
-Controllers use a view-model, which we typically call `$scope.vm` or `$scope.viewData`, to control view-specific state (ie which menu is open, whether a component is visible).
+We use the `controllerAs` syntax, as it provides a cleaner, more “javascript-y” controller behaviour ([styleguide](https://github.com/johnpapa/angular-styleguide#controllers)).
+
+Solid explanation of `controllerAs`: [Exploring Angular 1.3: Binding to Directive Controllers](http://blog.thoughtram.io/angularjs/2015/01/02/exploring-angular-1.3-bindToController.html)
+
+Controllers use a view-model, which we typically call `vm` or `viewData`, to hold view-specific state (ie which menu is open, whether a component is visible) and functions used in the DOM.
 
 ### Views
 

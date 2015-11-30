@@ -10,4 +10,4 @@
 
 Bower is set up with Angular, standard Angular modules, Underscore, and Helios Frame Runner. Packages are installed to `src/components`.
 
-NOTE: when you add a new bower dependency, or any JS file outside of `src/modules`, you’ll need to add its JS files to `config.json` so they can be injected into `index.html` by Gulp.
+**NOTE** when you add a new bower dependency, or any JS file outside of `src/modules`, you’ll need to add its JS files to `config.json` so they can be injected into `index.html` by Gulp.

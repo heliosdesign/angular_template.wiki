@@ -1,7 +1,5 @@
 Check the page list on the right &rarr;
 
-## Development
-
 ### Gulp
 
 `gulp` to watch, livereload and auto-inject `sass`, `js`, and `svg` files.
